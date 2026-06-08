@@ -1,0 +1,15 @@
+
+# Core
+numpy
+scipy
+matplotlib
+pandas
+
+# Audio I/O / DSP
+librosa
+sounddevice
+soundfile
+
+# ML
+tensorflow>=2.10.0,<2.13.0
+
